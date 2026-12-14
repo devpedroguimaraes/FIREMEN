@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Socorrista | FIREMEN CURSOS</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <style>
+        .course-detail-page {
+            position: relative;
+            overflow: hidden;
+            background: #0b0b0b;
+            color: #f4f4f4;
+            min-height: calc(100vh - 78px)
+        }
+
+        .detail-wrap {
+            padding: 55px 0 90px
+        }
+
+        .detail-hero {
+            display: grid;
+            grid-template-columns: 1.05fr .95fr;
+            gap: 34px;
+            align-items: stretch
+        }
+
+        .detail-media {
+            min-height: 390px;
+            border: 1px solid #303030;
+            border-radius: 22px;
+            overflow: hidden;
+            background: linear-gradient(135deg, #171717, #7f0d11);
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center
+        }
+
+        .detail-media img {
+            width: 100%;
+            height: 100%;
+            min-height: 390px;
+            object-fit: cover
+        }
+
+        .detail-media::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(181, 18, 23, .10), transparent 45%, rgba(217, 154, 36, .08));
+            pointer-events: none
+        }
+
+        .detail-info {
+            background: #151515;
+            border: 1px solid #303030;
+            border-radius: 22px;
+            padding: 34px
+        }
+
+        .detail-kicker {
+            color: #D71920;
+            font-size: 12px;
+            font-weight: 900;
+            letter-spacing: 2px;
+            text-transform: uppercase
+        }
+
+        .detail-info h1 {
+            font-size: clamp(34px, 4vw, 52px);
+            line-height: 1.08;
+            margin: 10px 0 16px
+        }
+
+        .detail-info p {
+            color: #b8b8b8;
+            line-height: 1.75
+        }
+
+        .detail-meta {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin: 22px 0
+        }
+
+        .detail-pill {
+            padding: 8px 12px;
+            border: 1px solid #383838;
+            border-radius: 999px;
+            color: #ddd;
+            background: #101010;
+            font-size: 12px;
+            font-weight: 700
+        }
+
+        .price {
+            font-size: 30px;
+            font-weight: 900;
+            color: #f2b84b;
+            margin: 18px 0
+        }
+
+        .detail-grid {
+            display: grid;
+            grid-template-columns: 1.15fr .85fr;
+            gap: 22px;
+            margin-top: 24px
+        }
+
+        .detail-panel {
+            background: #151515;
+            border: 1px solid #303030;
+            border-radius: 18px;
+            padding: 25px
+        }
+
+        .detail-panel h2 {
+            margin: 0 0 18px
+        }
+
+        .subject-detail {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            padding: 14px 0;
+            border-bottom: 1px solid #292929
+        }
+
+        .subject-detail:last-child {
+            border-bottom: 0
+        }
+
+        .subject-detail strong {
+            color: #fff
+        }
+
+        .subject-detail span {
+            color: #aaa;
+            font-size: 12px
+        }
+
+        .payment-list {
+            display: grid;
+            gap: 10px
+        }
+
+        .payment {
+            padding: 12px 14px;
+            border-radius: 10px;
+            background: #0e0e0e;
+            border: 1px solid #292929
+        }
+
+        .payment strong {
+            display: block
+        }
+
+        .payment span {
+            font-size: 12px;
+            color: #999
+        }
+
+        .detail-actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 25px
+        }
+
+        .detail-actions a {
+            padding: 12px 17px;
+            border-radius: 10px;
+            font-weight: 900
+        }
+
+        .detail-actions .primary {
+            background: #D99A24;
+            color: #171717
+        }
+
+        .detail-actions .secondary {
+            border: 1px solid #3a3a3a;
+            background: #111;
+            color: #fff
+        }
+
+        .academic-panel {
+            position: relative
+        }
+
+        .academic-kicker {
+            font-size: 10px;
+            letter-spacing: 1.8px;
+            color: #D99A24;
+            font-weight: 900;
+            margin-bottom: 8px
+        }
+
+        .academic-intro {
+            color: #8f8f8f !important;
+            font-size: 13px;
+            line-height: 1.6;
+            margin: -8px 0 18px
+        }
+
+        .subject-detail {
+            display: grid;
+            grid-template-columns: 48px minmax(0, 1fr) auto;
+            align-items: center;
+            gap: 14px;
+            padding: 15px 0;
+            border-bottom: 1px solid #292929
+        }
+
+        .subject-index {
+            width: 36px;
+            height: 36px;
+            display: grid;
+            place-items: center;
+            border: 1px solid #3a3a3a;
+            border-radius: 9px;
+            color: #D99A24;
+            font-size: 11px;
+            font-weight: 900;
+            background: #101010
+        }
+
+        .subject-name {
+            display: flex;
+            flex-direction: column;
+            gap: 3px
+        }
+
+        .subject-name strong {
+            font-size: 14px;
+            letter-spacing: .01em
+        }
+
+        .subject-name span {
+            font-size: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #666
+        }
+
+        .subject-hours {
+            font-size: 11px;
+            color: #aaa;
+            border-left: 1px solid #333;
+            padding-left: 14px;
+            white-space: nowrap
+        }
+
+        .payment {
+            background: linear-gradient(180deg, #121212, #0d0d0d) !important
+        }
+
+        .payment strong {
+            font-size: 13px
+        }
+
+        .payment span {
+            line-height: 1.5;
+            display: block;
+            margin-top: 3px
+        }
+
+        @media(max-width:600px) {
+            .subject-detail {
+                grid-template-columns: 42px minmax(0, 1fr)
+            }
+
+            .subject-hours {
+                grid-column: 2;
+                border-left: 0;
+                padding-left: 0
+            }
+
+            .detail-info {
+                padding: 25px
+            }
+        }
+
+        @media(max-width:900px) {
+
+            .detail-hero,
+            .detail-grid {
+                grid-template-columns: 1fr
+            }
+
+            .detail-media,
+            .detail-media img {
+                min-height: 280px
+            }
+
+            .detail-wrap {
+                padding-top: 35px
+            }
+        }
+     .detail-media .course-visual {width:100%;height:100%;min-height:390px;position:relative} .info-row {display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #333;color:#eee} .info-row span{text-align:right} .detail-panel p{color:#bbb;margin-top:16px} @media(max-width:600px){.detail-media .course-visual{min-height:280px}} </style><link rel="stylesheet" href="css/carousel.css">
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/pwa-icon-180.png">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="FIREMEN CURSOS">
+</head>
+
+<body class="public-courses-page">
+    <header class="site-header">
+        <div class="container header-content"><a href="index.html" class="logo"><img src="assets/logo.png"
+                    alt="FIREMEN CURSOS"></a>
+            <div class="mobile-header-brand" aria-label="FIREMEN CURSOS — Formação, profissionalismo e excelência">
+                <strong>FIREMEN CURSOS</strong>
+                <span>FORMAÇÃO · PROFISSIONALISMO · EXCELÊNCIA</span>
+            </div>
+            <button type="button" class="mobile-menu-button" aria-label="Abrir menu" aria-expanded="false">
+                <span class="mobile-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+            </button>
+
+            <nav class="main-nav"><a href="index.html">Início</a><a href="cursos.html">Cursos</a><a
+                    href="index.html">Sobre</a><a href="index.html">Contato</a>
+                
+            </nav>
+        </div>
+    </header>
+    <main class="course-detail-page spark-page"><canvas class="page-sparks" id="courseSparks"
+            aria-hidden="true"></canvas>
+        <div class="container detail-wrap">
+            <div class="detail-hero"><div class="detail-media"><div aria-hidden="true" class="course-image course-visual course-visual--rescuer">
+<span class="course-visual-ring"></span><span class="course-visual-mark">SO</span>
+<span class="course-visual-label">FIREMEN CURSOS</span>
+</div></div><section class="detail-info"><span class="detail-kicker">Atendimento de emergência</span><h1>Socorrista</h1><p>Conheça a capacitação em socorrismo.</p><div class="price">Consulte os valores</div><div class="detail-actions"><a class="primary" href="https://wa.me/5584987589497?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20FIREMEN%20CURSOS%20e%20quero%20saber%20mais%20sobre%20o%20curso%20de%20Socorrista.%20Poderiam%20me%20passar%20informa%C3%A7%C3%B5es%20sobre%20inscri%C3%A7%C3%B5es%20e%20turmas%3F" target="_blank" rel="noopener noreferrer">Inscreva-se pelo WhatsApp</a><a class="secondary" href="cursos.html">← Voltar aos cursos</a></div></section></div><div class="detail-grid"><section class="detail-panel"><div class="academic-kicker">INFORMAÇÕES DO CURSO</div><h2>Turmas e inscrições</h2><p>Consulte nossa equipe pelo WhatsApp para informações sobre horários, duração, valores e requisitos.</p></section></div>
+        </div>
+    </main>
+    <script>
+        (() => {
+            const canvas = document.getElementById('courseSparks'); if (!canvas) return; const ctx = canvas.getContext('2d'); let sparks = []; let dpr = 1;
+            function resize() { dpr = Math.min(window.devicePixelRatio || 1, 2); canvas.width = Math.floor(innerWidth * dpr); canvas.height = Math.floor(innerHeight * dpr); canvas.style.width = '100vw'; canvas.style.height = '100vh'; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
+            function make() { return { x: Math.random() * innerWidth, y: innerHeight + 12, vx: (Math.random() - .5) * 1.2, vy: -Math.random() * 2.6 - .8, life: 0, max: 50 + Math.random() * 100, size: .7 + Math.random() * 1.8, gold: Math.random() > .48 }; }
+            function seed() { sparks = Array.from({ length: 90 }, () => { const s = make(); s.y = Math.random() * innerHeight; s.life = Math.random() * s.max; return s; }); }
+            function frame() { ctx.clearRect(0, 0, innerWidth, innerHeight); for (const s of sparks) { s.life++; s.x += s.vx; s.y += s.vy; s.vy += .012; const a = Math.max(0, 1 - s.life / s.max); ctx.strokeStyle = s.gold ? `rgba(242,184,75,${a})` : `rgba(215,25,32,${a})`; ctx.lineWidth = s.size; ctx.beginPath(); ctx.moveTo(s.x - s.vx * 7, s.y - s.vy * 7); ctx.lineTo(s.x, s.y); ctx.stroke(); if (s.life >= s.max || s.y < -30) Object.assign(s, make()); } requestAnimationFrame(frame); }
+            addEventListener('resize', resize); resize(); seed(); frame();
+        })();
+    </script>
+
+    <script>
+        (function () {
+            if ("serviceWorker" in navigator) {
+                window.addEventListener("load", function () {
+                    navigator.serviceWorker.register("/service-worker.js", { scope: "/" })
+                        .catch(function (error) { console.warn("FIREMEN PWA:", error); });
+                });
+            }
+        })();
+    </script>
+    <script src="js/menu.js"></script>
+    <script src="js/static-mode.js"></script>
+</body>
+
+</html>
