@@ -1,0 +1,351 @@
+/* ============================================================
+   FIREMEN CURSOS
+   DASHBOARD RESPONSIVO
+============================================================ */
+
+.admin-page,
+.dashboard-page,
+.student-page {
+    width: 100%;
+    min-width: 0;
+    overflow-x: hidden;
+}
+
+
+/* ============================================================
+   CABEÇALHO DA PÁGINA
+============================================================ */
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+
+    margin-bottom: 35px;
+}
+
+.page-header > div {
+    min-width: 0;
+}
+
+.page-header h1 {
+    overflow-wrap: break-word;
+}
+
+.page-header p {
+    max-width: 700px;
+}
+
+
+/* ============================================================
+   GRID
+============================================================ */
+
+.content-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            2,
+            minmax(0, 1fr)
+        );
+
+    gap: 28px;
+}
+
+
+/* ============================================================
+   PAINEL
+============================================================ */
+
+.panel {
+    min-width: 0;
+
+    background: #FFFFFF;
+
+    border:
+        1px solid #E2E2E2;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 30px rgba(
+            0,
+            0,
+            0,
+            0.06
+        );
+}
+
+
+/* ============================================================
+   FORM GRID
+============================================================ */
+
+.form-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            2,
+            minmax(0, 1fr)
+        );
+
+    gap: 20px;
+}
+
+.form-group {
+    min-width: 0;
+}
+
+.form-group.full {
+    grid-column: 1 / -1;
+}
+
+
+/* ============================================================
+   INPUTS
+============================================================ */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    min-width: 0;
+
+    padding: 13px 15px;
+
+    border:
+        1px solid #D8D8D8;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    background: #FFFFFF;
+
+    transition:
+        border-color .2s ease,
+        box-shadow .2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #B51217;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(181, 18, 23, 0.10);
+}
+
+
+/* ============================================================
+   BOTÕES
+============================================================ */
+
+.submit-button,
+.view-button,
+.back-button {
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: break-word;
+}
+
+
+/* ============================================================
+   LISTA DE ALUNOS
+============================================================ */
+
+.students-list {
+    width: 100%;
+    min-width: 0;
+}
+
+.student-item {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 18px 0;
+
+    border-bottom:
+        1px solid #EEEEEE;
+}
+
+.student-info {
+    min-width: 0;
+    flex: 1;
+}
+
+.student-name {
+    font-weight: 800;
+
+    overflow-wrap: break-word;
+}
+
+.student-email {
+    color: #707070;
+
+    overflow-wrap: anywhere;
+
+    word-break: break-word;
+}
+
+.student-actions {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+
+    flex-wrap: wrap;
+}
+
+
+/* ============================================================
+   MENSAGENS
+============================================================ */
+
+.success-message,
+.error-message,
+.empty-message {
+    width: 100%;
+    max-width: 100%;
+
+    overflow-wrap: break-word;
+}
+
+
+/* ============================================================
+   TABELAS
+============================================================ */
+
+.panel table {
+    min-width: 650px;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+
+/* ============================================================
+   1024PX
+============================================================ */
+
+@media (max-width: 1024px) {
+
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* ============================================================
+   768PX
+============================================================ */
+
+@media (max-width: 773px) {
+
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .back-button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full {
+        grid-column: auto;
+    }
+
+    .student-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .student-actions {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+}
+
+
+/* ============================================================
+   600PX
+============================================================ */
+
+@media (max-width: 600px) {
+
+    .page-header {
+        margin-bottom: 25px;
+    }
+
+    .page-header h1 {
+        font-size: 28px;
+    }
+
+    .page-header p {
+        font-size: 14px;
+    }
+
+    .panel {
+        padding: 18px;
+        border-radius: 16px;
+    }
+
+    .form-grid {
+        gap: 15px;
+    }
+
+    .student-item {
+        padding: 16px 0;
+    }
+
+    .student-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .student-actions a,
+    .student-actions button {
+        width: 100%;
+        text-align: center;
+    }
+
+}
+
+
+/* ============================================================
+   400PX
+============================================================ */
+
+@media (max-width: 400px) {
+
+    .panel {
+        padding: 14px;
+    }
+
+    .page-header h1 {
+        font-size: 25px;
+    }
+
+}

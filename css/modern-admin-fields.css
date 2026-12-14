@@ -1,0 +1,470 @@
+/* FIREMEN • Campos administrativos — UI moderna */
+.modern-ui {
+    --ui-bg: #0b0b0c;
+    --ui-panel: rgba(24,24,25,.94);
+    --ui-field: #101011;
+    --ui-border: #343438;
+    --ui-border-hover: #4b4b50;
+    --ui-muted: #96969d;
+    --ui-text: #f5f5f6;
+    --ui-gold: #D99A24;
+}
+
+.modern-ui .page,
+.modern-ui .admin-page,
+.modern-ui .dashboard-page {
+    min-height: calc(100vh - 78px);
+}
+
+.modern-ui .panel {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,.08) !important;
+    background: linear-gradient(145deg, rgba(28,28,29,.98), rgba(19,19,20,.98)) !important;
+    box-shadow: 0 18px 45px rgba(0,0,0,.22);
+}
+
+.modern-ui .panel::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 2px;
+    background: linear-gradient(90deg, #B51217, #D99A24, transparent 80%);
+    opacity: .9;
+}
+
+.modern-ui .panel h2 {
+    letter-spacing: -.02em;
+}
+
+/* Campos */
+.modern-ui .field {
+    position: relative;
+    margin-bottom: 18px;
+}
+
+.modern-ui .field label,
+.modern-ui .form-group label {
+    display: block;
+    margin: 0 0 8px;
+    color: #e8e8ea;
+    font-size: 12px;
+    line-height: 1.3;
+    font-weight: 800;
+    letter-spacing: .02em;
+}
+
+.modern-ui .field input,
+.modern-ui .field select,
+.modern-ui .field textarea,
+.modern-ui .form-group input,
+.modern-ui .form-group select,
+.modern-ui .form-group textarea {
+    width: 100%;
+    min-height: 48px;
+    box-sizing: border-box;
+    padding: 13px 14px;
+    border: 1px solid var(--ui-border) !important;
+    border-radius: 12px !important;
+    outline: none;
+    background: linear-gradient(180deg, #141416, #0f0f10) !important;
+    color: var(--ui-text) !important;
+    font: inherit;
+    font-size: 14px;
+    line-height: 1.4;
+    transition: border-color .2s ease, box-shadow .2s ease, background .2s ease, transform .2s ease;
+}
+
+.modern-ui .field textarea,
+.modern-ui .form-group textarea {
+    min-height: 116px;
+    resize: vertical;
+}
+
+.modern-ui .field input:hover,
+.modern-ui .field select:hover,
+.modern-ui .field textarea:hover,
+.modern-ui .form-group input:hover,
+.modern-ui .form-group select:hover,
+.modern-ui .form-group textarea:hover {
+    border-color: var(--ui-border-hover) !important;
+}
+
+.modern-ui .field input:focus,
+.modern-ui .field select:focus,
+.modern-ui .field textarea:focus,
+.modern-ui .form-group input:focus,
+.modern-ui .form-group select:focus,
+.modern-ui .form-group textarea:focus {
+    border-color: #B51217 !important;
+    box-shadow: 0 0 0 4px rgba(181,18,23,.13), 0 8px 25px rgba(0,0,0,.16);
+    background: #111113 !important;
+}
+
+.modern-ui input::placeholder,
+.modern-ui textarea::placeholder {
+    color: #66666d !important;
+}
+
+.modern-ui select {
+    cursor: pointer;
+}
+
+.modern-ui input[type="file"] {
+    padding: 04px !important;
+    cursor: pointer;
+}
+
+.modern-ui input[type="file"]::file-selector-button {
+    margin-right: 10px;
+    border: 0;
+    border-radius: 9px;
+    padding: 9px 12px;
+    background: #29292c;
+    color: #f2f2f3;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.modern-ui input[type="file"]::file-selector-button:hover {
+    background: #3a3a3e;
+}
+
+/* Grupos em duas colunas */
+.modern-ui .row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(150px, .42fr);
+    gap: 14px;
+    align-items: start;
+}
+
+/* Matérias */
+.modern-ui .subject-list {
+    display: grid;
+    gap: 10px;
+    margin: 10px 0 12px;
+    padding: 12px;
+    border: 1px solid rgba(255,255,255,.07);
+    border-radius: 14px;
+    background: rgba(0,0,0,.18);
+}
+
+.modern-ui .subject {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 130px 42px;
+    gap: 9px;
+    padding: 8px;
+    border: 1px solid rgba(255,255,255,.06);
+    border-radius: 12px;
+    background: rgba(255,255,255,.025);
+}
+
+.modern-ui .subject input {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border: 1px solid #343438;
+    border-radius: 10px;
+    background: #101011;
+    color: #fff;
+    outline: none;
+}
+
+.modern-ui .subject input:focus {
+    border-color: #B51217;
+    box-shadow: 0 0 0 3px rgba(181,18,23,.12);
+}
+
+.modern-ui .subject button {
+    width: 42px;
+    min-height: 44px;
+    border: 1px solid rgba(215,25,32,.25);
+    background: rgba(181,18,23,.10);
+    color: #ff8e93;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.modern-ui .subject button:hover {
+    background: #B51217;
+    color: #fff;
+}
+
+.modern-ui .small-btn {
+    min-height: 44px;
+    border: 1px dashed #4a4a4e;
+    border-radius: 11px;
+    background: rgba(255,255,255,.025);
+    color: #e5e5e6;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.modern-ui .small-btn:hover {
+    border-color: #D99A24;
+    color: #F2B84B;
+    background: rgba(217,154,36,.06);
+}
+
+/* Checkboxes como opções */
+.modern-ui .checks {
+    display: grid;
+    gap: 8px;
+    margin: 10px 0 18px;
+    padding: 10px;
+    border: 1px solid rgba(255,255,255,.07);
+    border-radius: 14px;
+    background: rgba(0,0,0,.16);
+}
+
+.modern-ui .checks label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 42px;
+    padding: 8px 10px;
+    border-radius: 10px;
+    color: #d8d8da;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.modern-ui .checks label:hover {
+    background: rgba(255,255,255,.04);
+    color: #fff;
+}
+
+.modern-ui input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    min-height: 17px;
+    accent-color: #D99A24;
+    cursor: pointer;
+}
+
+.modern-ui .submit,
+.modern-ui .save,
+.modern-ui .submit-button {
+    min-height: 48px;
+    border: 0;
+    border-radius: 12px;
+    padding: 12px 18px;
+    background: linear-gradient(135deg, #B51217, #D71920);
+    color: #fff;
+    font-weight: 900;
+    letter-spacing: .01em;
+    cursor: pointer;
+    box-shadow: 0 10px 24px rgba(181,18,23,.18);
+    transition: .2s ease;
+}
+
+.modern-ui .submit:hover,
+.modern-ui .save:hover,
+.modern-ui .submit-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(181,18,23,.25);
+}
+
+/* Configurações / pagamentos */
+.modern-ui .pay-row {
+    display: grid;
+    grid-template-columns: 36px minmax(0, 1fr) minmax(0, 1fr);
+    gap: 10px;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 9px;
+    border: 1px solid rgba(255,255,255,.07);
+    border-radius: 12px;
+    background: rgba(255,255,255,.025);
+}
+
+.modern-ui .pay-row input[type="text"] {
+    min-height: 44px;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border: 1px solid #343438 !important;
+    border-radius: 10px;
+    background: #101011 !important;
+    color: #fff !important;
+}
+
+/* Ações e links */
+.modern-ui .back,
+.modern-ui .back-button {
+    border: 1px solid #353539;
+    border-radius: 11px;
+    background: #1b1b1d;
+    color: #fff;
+    transition: .2s ease;
+}
+
+.modern-ui .back:hover,
+.modern-ui .back-button:hover {
+    border-color: #B51217;
+    background: #222224;
+    transform: translateY(-1px);
+}
+
+@media (max-width: 700px) {
+    .modern-ui .row,
+    .modern-ui .pay-row {
+        grid-template-columns: 1fr;
+    }
+
+    .modern-ui .subject {
+        grid-template-columns: 1fr 1fr 42px;
+    }
+}
+
+@media (max-width: 520px) {
+    .modern-ui .subject {
+        grid-template-columns: 1fr 42px;
+    }
+    .modern-ui .subject input:nth-child(2) {
+        grid-column: 1 / 2;
+    }
+}
+
+/* ============================================================
+   GERENCIAR CURSOS — PADRÃO DE AÇÕES E CAMPOS
+============================================================ */
+.modern-ui .course-actions{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    flex-wrap:wrap;
+}
+.modern-ui .course-actions form{margin:0;display:flex;align-items:center}
+.modern-ui .course-actions .detail-link,
+.modern-ui .course-actions .course-toggle,
+.modern-ui .course-actions .course-delete{
+    min-height:36px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    box-sizing:border-box;
+    white-space:nowrap;
+}
+
+/* Seletor de imagem: botão vermelho, texto sempre dentro */
+.modern-ui .course-file-field{display:grid;grid-template-columns:minmax(0,1fr);gap:7px}
+.modern-ui .course-file-field input[type="file"]{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.modern-ui .course-file-button{
+    width:100%;
+    min-height:44px;
+    box-sizing:border-box;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:10px 12px;
+    border:1px solid #B51217;
+    border-radius:10px;
+    background:linear-gradient(135deg,#B51217,#D71920);
+    color:#fff;
+    font-size:12px;
+    font-weight:900;
+    line-height:1.2;
+    text-align:center;
+    cursor:pointer;
+    white-space:normal;
+    overflow-wrap:anywhere;
+    box-shadow:0 7px 18px rgba(181,18,23,.18);
+    transition:.2s ease;
+}
+.modern-ui .course-file-button:hover{transform:translateY(-1px);background:#D71920}
+.modern-ui .course-file-name{display:block;min-width:0;color:#888;font-size:11px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
+
+/* Remover matéria */
+.modern-ui .delete-discipline,
+.modern-ui .remove-subject-btn{
+    min-height:36px;
+    min-width:126px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    box-sizing:border-box;
+    padding:8px 12px;
+    border:1px solid #B51217;
+    border-radius:9px;
+    background:#B51217;
+    color:#fff;
+    font-size:11px;
+    font-weight:900;
+    line-height:1.1;
+    white-space:nowrap;
+    cursor:pointer;
+    transition:.2s ease;
+}
+.modern-ui .delete-discipline:hover,
+.modern-ui .remove-subject-btn:hover{background:#D71920;border-color:#D71920;transform:translateY(-1px)}
+
+/* Adicionar matéria */
+.modern-ui .add-subject-btn,
+.modern-ui .save-payment-btn{
+    min-height:44px;
+    width:100%;
+    border:1px solid #D99A24;
+    border-radius:10px;
+    padding:10px 16px;
+    background:linear-gradient(135deg,#D99A24,#F2B84B);
+    color:#171717;
+    font-size:12px;
+    font-weight:900;
+    line-height:1.2;
+    cursor:pointer;
+    transition:.2s ease;
+    box-shadow:0 7px 18px rgba(217,154,36,.12);
+}
+.modern-ui .add-subject-btn:hover,
+.modern-ui .save-payment-btn:hover{transform:translateY(-1px);filter:brightness(1.06)}
+
+/* Formas de pagamento: opções mais claras e alinhadas */
+.modern-ui .payment-checks{gap:8px}
+.modern-ui .payment-checks label,
+.modern-ui .publish-check{
+    display:flex;
+    align-items:center;
+    gap:11px;
+    min-height:44px;
+    margin:0;
+    padding:9px 12px;
+    border:1px solid #303030;
+    border-radius:10px;
+    background:#151515;
+}
+.modern-ui .payment-checks label:hover,
+.modern-ui .publish-check:hover{border-color:#555;background:#1a1a1a}
+.modern-ui .payment-checks input[type="checkbox"],
+.modern-ui .publish-check input[type="checkbox"]{
+    flex:0 0 auto;
+    width:19px;
+    height:19px;
+    min-height:19px;
+    margin:0;
+    accent-color:#B51217;
+}
+.modern-ui .payment-checks label{font-size:12px;font-weight:700;color:#ddd}
+.modern-ui .publish-check{margin-top:14px!important;margin-bottom:14px!important}
+.modern-ui .publish-check span{font-size:12px;font-weight:800;color:#ddd}
+
+@media(max-width:700px){
+ .modern-ui .item-top{align-items:flex-start}
+ .modern-ui .course-actions{width:100%;justify-content:flex-start}
+ .modern-ui .course-actions .detail-link,
+ .modern-ui .course-actions .course-toggle,
+ .modern-ui .course-actions .course-delete{flex:1 1 auto}
+ .modern-ui .delete-discipline{min-width:112px}
+}
+.modern-ui .course-payment-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
+.modern-ui .course-payment-options label{display:flex;align-items:center;gap:9px;min-height:38px;padding:8px 10px;border:1px solid #303030;border-radius:9px;background:#151515;color:#ddd;font-size:11px;font-weight:700;cursor:pointer}
+.modern-ui .course-payment-options label:hover{border-color:#555;background:#1a1a1a}
+.modern-ui .course-payment-options input[type="checkbox"]{width:18px;height:18px;min-height:18px;margin:0;accent-color:#B51217;flex:0 0 auto}
+.modern-ui .course-payment-options span{min-width:0;overflow-wrap:anywhere}
+@media(max-width:600px){.modern-ui .course-payment-options{grid-template-columns:1fr}}

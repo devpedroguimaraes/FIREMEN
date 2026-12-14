@@ -1,0 +1,13 @@
+FIREMEN — VERSÃO HTML + CSS + JAVASCRIPT
+
+Abra index.html para a página inicial. As demais páginas HTML estão na raiz.
+css/, js/ e assets/ contêm todos os arquivos visuais e scripts da aplicação.
+html-originais/ preserva integralmente os HTMLs de templates anteriores, incluindo os textos e as expressões de exibição, para consulta futura.
+
+As páginas HTML da raiz foram convertidas do template Flask/Jinja para HTML comum.
+Dados públicos do curso e a imagem foram incorporados à versão estática.
+Nenhum arquivo Python, Flask, SQL ou banco de dados foi incluído.
+
+IMPORTANTE: HTML/CSS/JS sem servidor não executam autenticação segura, consulta/gravação multiusuário, envio real de e-mails, pagamentos, emissão de documentos, Web Push ou verificações de declarações. Formulários de servidor ficam desativados com aviso, para não simular que gravaram dados. Dados pessoais e senhas do banco original não foram expostos em arquivos públicos.
+
+Para hospedar: envie os arquivos desta pasta para uma hospedagem estática, mantendo a estrutura.

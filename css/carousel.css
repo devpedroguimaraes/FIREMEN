@@ -1,0 +1,40 @@
+/* FIREMEN - carrossel de cursos e artes gráficas sem dependências externas */
+.course-carousel { position: relative; width: 100%; min-width: 0; }
+.course-carousel-toolbar, .course-carousel-footer { display: flex; justify-content: space-between; align-items: center; gap: 18px; }
+.course-carousel-toolbar { margin-bottom: 20px; }
+.carousel-helper { margin: 0; font-size: 14px; opacity: .78; }
+.course-carousel-arrows { display: flex; gap: 9px; flex-shrink: 0; }
+.carousel-arrow { display: grid; place-items: center; width: 46px; height: 46px; border: 1px solid rgba(165,165,165,.35); border-radius: 50%; background: #1b1b1b; color: #fff; font-size: 22px; line-height: 1; transition: transform .2s, background .2s; cursor: pointer; }
+.carousel-arrow:hover, .carousel-arrow:focus-visible { background: #b51217; transform: translateY(-2px); outline-offset: 3px; }
+.course-carousel-viewport { overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -ms-overflow-style: none; overscroll-behavior-x: contain; scroll-behavior: smooth; padding: 10px 2px 24px; }
+.course-carousel-viewport::-webkit-scrollbar { display: none; }
+.course-carousel-viewport:focus-visible { outline: 2px solid #d4292f; outline-offset: 2px; }
+.course-carousel-track { --carousel-gap: 22px; display: flex; align-items: stretch; gap: var(--carousel-gap); }
+.course-carousel-track > .carousel-course-card { flex: 0 0 calc((100% - var(--carousel-gap) * 2) / 3); min-width: 0; scroll-snap-align: start; animation: none; display: flex; flex-direction: column; }
+.course-carousel-track > .carousel-course-card:hover { transform: translateY(-4px); }
+.carousel-course-card .course-content { flex: 1; display: flex; flex-direction: column; }
+.carousel-course-card .course-content .course-link { margin-top: auto; }
+.carousel-course-card .course-content h3 { overflow-wrap: anywhere; }
+.carousel-course-card .course-summary { min-height: 3em; }
+.course-carousel-track .carousel-course-card:last-child .course-content > p:not(.course-hours) { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.course-carousel-footer { margin-top: 3px; }
+.course-carousel-dots { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.carousel-dot { width: 9px; height: 9px; padding: 0; border: none; background: #777; border-radius: 9px; opacity: .65; cursor: pointer; transition: width .25s, background .25s, opacity .25s; }
+.carousel-dot.is-active { width: 29px; background: #db3036; opacity: 1; }
+.course-carousel-all { font-weight: 800; color: #d32c32; text-decoration: none; white-space: nowrap; }
+.course-carousel-all:hover { text-decoration: underline; }
+/* Artes ilustrativas tipográficas: não representam fotos reais dos cursos. */
+.course-visual { isolation: isolate; background: radial-gradient(circle at 70% 25%,#983135 0%,#581217 35%,#171717 100%); }
+.course-visual::before { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(135deg,transparent 0 20px,rgba(255,255,255,.035) 21px 22px); }
+.course-visual::after { content: none; }
+.course-visual--mirim { background: radial-gradient(circle at 75% 15%,#b86934 0%,#733017 40%,#211411 100%); }
+.course-visual--lifeguard { background: radial-gradient(circle at 70% 20%,#29758b 0%,#164454 40%,#101e29 100%); }
+.course-visual--rescuer { background: radial-gradient(circle at 70% 20%,#a9303f 0%,#65202c 40%,#1e141b 100%); }
+.course-visual-ring { position: absolute; width: 160px; height: 160px; border-radius: 50%; border: 1px solid rgba(255,255,255,.23); box-shadow: 0 0 0 26px rgba(255,255,255,.035), 0 0 0 55px rgba(255,255,255,.025); transform: translate(15px, -5px); }
+.course-visual-mark { position: relative; z-index: 1; font-size: clamp(48px,6vw,76px); font-weight: 900; letter-spacing: -.09em; color: #fff; text-shadow: 0 4px 28px rgba(0,0,0,.2); }
+.course-visual-label { position: absolute; z-index: 1; bottom: 15px; left: 19px; font-size: 10px; font-weight: 800; letter-spacing: .18em; color: rgba(255,255,255,.8); }
+/* Ajuste visual dos quatro novos cursos na página de catálogo */
+.public-courses-page .courses-grid .carousel-course-card .course-summary { min-height: 60px; }
+@media (max-width: 950px) { .course-carousel-track > .carousel-course-card { flex-basis: calc((100% - var(--carousel-gap)) / 2); } }
+@media (max-width: 620px) { .course-carousel-track { --carousel-gap: 14px; } .course-carousel-track > .carousel-course-card { flex-basis: 88%; } .course-carousel-toolbar { align-items: flex-end; } .carousel-helper { max-width: 58%; font-size: 12px; } .carousel-arrow { width: 42px; height: 42px; } .course-carousel-footer { gap: 8px; } .course-carousel-all { font-size: 12px; } .course-visual-mark { font-size: 68px; } }
+@media (prefers-reduced-motion: reduce) { .course-carousel-viewport { scroll-behavior: auto; } .carousel-arrow, .carousel-dot { transition: none; } }
