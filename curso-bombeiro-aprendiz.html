@@ -329,8 +329,7 @@
             </nav>
         </div>
     </header>
-    <main class="course-detail-page spark-page"><canvas class="page-sparks" id="courseSparks"
-            aria-hidden="true"></canvas>
+    <main class="course-detail-page spark-page">
         <div class="container detail-wrap">
             <div class="detail-hero"><div class="detail-media"><div aria-hidden="true" class="course-image course-visual course-visual--mirim">
 <span class="course-visual-ring"></span><span class="course-visual-mark">BA</span>
@@ -338,16 +337,7 @@
 </div></div><section class="detail-info"><span class="detail-kicker">Formação para crianças e adolescentes</span><h1>Bombeiro Aprendiz</h1><p>Aprendizado, responsabilidade e cidadania.</p><div class="price">R$ 89,99 por mês</div><p>Vagas limitadas! Garanta já a sua.</p><div class="detail-actions"><a class="primary" href="https://wa.me/5584987589497?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20FIREMEN%20CURSOS%20e%20quero%20saber%20mais%20sobre%20o%20curso%20de%20Bombeiro%20Aprendiz.%20Poderiam%20me%20passar%20informa%C3%A7%C3%B5es%20sobre%20inscri%C3%A7%C3%B5es%20e%20turmas%3F" target="_blank" rel="noopener noreferrer">Inscreva-se pelo WhatsApp</a><a class="secondary" href="cursos.html">← Voltar aos cursos</a></div></section></div><div class="detail-grid"><section class="detail-panel"><div class="academic-kicker">INFORMAÇÕES DO CURSO</div><h2>Horários e inscrição</h2><div class="info-row"><strong>Faixa etária</strong><span>De 6 a 17 anos</span></div><div class="info-row"><strong>Aulas</strong><span>Todos os sábados</span></div><div class="info-row"><strong>Horário</strong><span>6 a 10 anos: 07:40 às 12:00<br/>11 a 17 anos: 07:40 às 15:00</span></div><div class="info-row"><strong>Duração</strong><span>12 meses</span></div><div class="info-row"><strong>Local</strong><span>Escola Ateneu</span></div><div class="info-row"><strong>Inscrição</strong><span>R$ 110,00</span></div><p>Comece a pagar a mensalidade só 30 dias após a inscrição.</p></section><section class="detail-panel"><div class="academic-kicker">FARDAMENTO</div><h2>Valores do uniforme</h2><div class="info-row"><strong>Calça</strong><span>R$ 180,00</span></div><div class="info-row"><strong>Camisa</strong><span>R$ 55,00</span></div><div class="info-row"><strong>Cinto</strong><span>R$ 45,00</span></div><div class="info-row"><strong>Coturno</strong><span>R$ 165,00</span></div><p>Pedido com 50% de sinal. Restante na entrega.</p></section></div>
         </div>
     </main>
-    <script>
-        (() => {
-            const canvas = document.getElementById('courseSparks'); if (!canvas) return; const ctx = canvas.getContext('2d'); let sparks = []; let dpr = 1;
-            function resize() { dpr = Math.min(window.devicePixelRatio || 1, 2); canvas.width = Math.floor(innerWidth * dpr); canvas.height = Math.floor(innerHeight * dpr); canvas.style.width = '100vw'; canvas.style.height = '100vh'; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
-            function make() { return { x: Math.random() * innerWidth, y: innerHeight + 12, vx: (Math.random() - .5) * 1.2, vy: -Math.random() * 2.6 - .8, life: 0, max: 50 + Math.random() * 100, size: .7 + Math.random() * 1.8, gold: Math.random() > .48 }; }
-            function seed() { sparks = Array.from({ length: 90 }, () => { const s = make(); s.y = Math.random() * innerHeight; s.life = Math.random() * s.max; return s; }); }
-            function frame() { ctx.clearRect(0, 0, innerWidth, innerHeight); for (const s of sparks) { s.life++; s.x += s.vx; s.y += s.vy; s.vy += .012; const a = Math.max(0, 1 - s.life / s.max); ctx.strokeStyle = s.gold ? `rgba(242,184,75,${a})` : `rgba(215,25,32,${a})`; ctx.lineWidth = s.size; ctx.beginPath(); ctx.moveTo(s.x - s.vx * 7, s.y - s.vy * 7); ctx.lineTo(s.x, s.y); ctx.stroke(); if (s.life >= s.max || s.y < -30) Object.assign(s, make()); } requestAnimationFrame(frame); }
-            addEventListener('resize', resize); resize(); seed(); frame();
-        })();
-    </script>
+    
 
     <script>
         (function () {
@@ -361,6 +351,7 @@
     </script>
     <script src="js/menu.js"></script>
     <script src="js/static-mode.js"></script>
+<script src="js/sparks.js"></script>
 </body>
 
 </html>

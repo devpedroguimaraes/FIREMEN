@@ -3214,3 +3214,7 @@ body.photo-modal-open {
     .site-header .logo img { width: 64px; }
     .site-header .main-nav a { font-size: 17px; padding-block: 15px; }
 }
+
+/* Global decorative sparks, independent of page sections. */
+.page-sparks.global-sparks { position: fixed !important; inset: 0 !important; z-index: 900 !important; pointer-events: none !important; opacity: .48 !important; }
+@media (prefers-reduced-motion: reduce) { .global-sparks { display: none !important; } }

@@ -1,0 +1,8 @@
+(() => {
+            const canvas = document.createElement('canvas'); canvas.className = 'page-sparks global-sparks'; canvas.setAttribute('aria-hidden', 'true'); document.body.appendChild(canvas); const ctx = canvas.getContext('2d'); if (!ctx) return; let sparks = []; let dpr = 1;
+            function resize() { dpr = Math.min(window.devicePixelRatio || 1, 2); canvas.width = Math.floor(innerWidth * dpr); canvas.height = Math.floor(innerHeight * dpr); canvas.style.width = '100vw'; canvas.style.height = '100vh'; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
+            function make() { return { x: Math.random() * innerWidth, y: innerHeight + 12, vx: (Math.random() - .5) * 1.2, vy: -Math.random() * 2.6 - .8, life: 0, max: 50 + Math.random() * 100, size: .7 + Math.random() * 1.8, gold: Math.random() > .48 }; }
+            function seed() { sparks = Array.from({ length: innerWidth < 600 ? 45 : 90 }, () => { const s = make(); s.y = Math.random() * innerHeight; s.life = Math.random() * s.max; return s; }); }
+            function frame() { ctx.clearRect(0, 0, innerWidth, innerHeight); for (const s of sparks) { s.life++; s.x += s.vx; s.y += s.vy; s.vy += .012; const a = Math.max(0, 1 - s.life / s.max); ctx.strokeStyle = s.gold ? `rgba(242,184,75,${a})` : `rgba(215,25,32,${a})`; ctx.lineWidth = s.size; ctx.beginPath(); ctx.moveTo(s.x - s.vx * 7, s.y - s.vy * 7); ctx.lineTo(s.x, s.y); ctx.stroke(); if (s.life >= s.max || s.y < -30) Object.assign(s, make()); } requestAnimationFrame(frame); }
+            addEventListener('resize', resize); resize(); seed(); if (!matchMedia('(prefers-reduced-motion: reduce)').matches) frame();
+        })();
