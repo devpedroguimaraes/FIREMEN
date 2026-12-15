@@ -99,3 +99,7 @@
     .course-card .course-summary { min-height: 3em; }
     .course-facts dl:first-of-type dd:nth-of-type(3) { min-height: 3em; }
 }
+
+.course-facts .course-topics { padding-left: 17px; margin: 0 0 12px; display: grid; gap: 7px; list-style: disc; }
+.course-facts .course-topics li { line-height: 1.5; }
+.course-card .course-summary { overflow-wrap: anywhere; }

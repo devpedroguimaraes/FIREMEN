@@ -1,668 +1,399 @@
 <!DOCTYPE html>
+
 <html lang="pt-BR">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="FIREMEN CURSOS - Capacitação para o seu futuro.">
-    <meta name="theme-color" content="#171717">
-
-    <title>FIREMEN CURSOS</title>
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="css/global.css">
-    <link rel="stylesheet" href="css/responsive.css">
-    <link rel="stylesheet" href="css/carousel.css">
-
-    <link rel="manifest" href="manifest.json">
-    <link rel="apple-touch-icon" sizes="180x180" href="assets/pwa-icon-180.png">
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="FIREMEN CURSOS">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="FIREMEN CURSOS - Capacitação para o seu futuro." name="description"/>
+<meta content="#171717" name="theme-color"/>
+<title>FIREMEN CURSOS</title>
+<!-- CSS -->
+<link href="css/global.css" rel="stylesheet"/>
+<link href="css/responsive.css" rel="stylesheet"/>
+<link href="css/carousel.css" rel="stylesheet"/>
+<link href="manifest.json" rel="manifest"/>
+<link href="assets/pwa-icon-180.png" rel="apple-touch-icon" sizes="180x180"/>
+<meta content="yes" name="mobile-web-app-capable"/>
+<meta content="yes" name="apple-mobile-web-app-capable"/>
+<meta content="black-translucent" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="FIREMEN CURSOS" name="apple-mobile-web-app-title"/>
 </head>
-
 <body>
-
-    <div id="topo"></div>
-
-    <!-- =========================================================
+<div id="topo"></div>
+<!-- =========================================================
          HEADER
     ========================================================== -->
-
-    <header class="site-header">
-
-        <div class="container header-content">
-
-            <!-- LOGO
+<header class="site-header">
+<div class="container header-content">
+<!-- LOGO
                  A página inicial agora usa a rota Flask "/".
                  Não usamos /index.html.
             -->
-            <a href="index.html" class="logo" aria-label="FIREMEN CURSOS - Início">
-                <img src="assets/logo.png" alt="FIREMEN CURSOS">
-            </a>
-            <div class="mobile-header-brand" aria-label="FIREMEN CURSOS — Formação, profissionalismo e excelência">
-                <strong>FIREMEN CURSOS</strong>
-                <span>FORMAÇÃO · PROFISSIONALISMO · EXCELÊNCIA</span>
-            </div>
-
-
-            <!-- MENU -->
-            <button type="button" class="mobile-menu-button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-navigation">
-                <span class="mobile-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
-            </button>
-
-            <nav id="main-navigation" class="main-nav" aria-label="Navegação principal">
-
-                <a href="cursos.html">
+<a aria-label="FIREMEN CURSOS - Início" class="logo" href="index.html">
+<img alt="FIREMEN CURSOS" src="assets/logo.png"/>
+</a>
+<div aria-label="FIREMEN CURSOS — Formação, profissionalismo e excelência" class="mobile-header-brand">
+<strong>FIREMEN CURSOS</strong>
+<span>FORMAÇÃO · PROFISSIONALISMO · EXCELÊNCIA</span>
+</div>
+<!-- MENU -->
+<button aria-controls="main-navigation" aria-expanded="false" aria-label="Abrir menu" class="mobile-menu-button" type="button">
+<span aria-hidden="true" class="mobile-menu-icon"><span></span><span></span><span></span></span>
+</button>
+<nav aria-label="Navegação principal" class="main-nav" id="main-navigation">
+<a href="cursos.html">
                     Cursos
                 </a>
-            
-                <a href="#sobre">
+<a href="#sobre">
                     Sobre
                 </a>
-
-                <a href="#contato">
+<a href="#contato">
                     Contato
                 </a>
 </nav>
-
-        </div>
-
-    </header>
-
-
-    <!-- =========================================================
+</div>
+</header>
+<!-- =========================================================
          CONTEÚDO PRINCIPAL
     ========================================================== -->
-
-    <main>
-
-        <!-- HERO -->
-
-        <section class="hero">
-
-            <div class="container hero-content">
-
-                <div class="hero-text">
-
-                    <span class="hero-label">
+<main>
+<!-- HERO -->
+<section class="hero">
+<div class="container hero-content">
+<div class="hero-text">
+<span class="hero-label">
                         FIREMEN CURSOS
                     </span>
-
-                    <h1>
+<h1>
                         Capacitação para
-                        <br>
-                        <span>
+                        <br/>
+<span>
                             seu futuro.
                         </span>
-                    </h1>
-
-                    <p>
+</h1>
+<p>
                         Encontre cursos para desenvolver seus
                         conhecimentos, aprimorar suas habilidades
                         e se preparar para novas oportunidades
                         profissionais.
                     </p>
-
-                    <div class="hero-buttons">
-
-                        <a href="cursos.html" class="btn-primary">
+<div class="hero-buttons">
+<a class="btn-primary" href="cursos.html">
                             Ver nossos cursos
                         </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- =====================================================
+</div>
+</div>
+</div>
+</section>
+<!-- =====================================================
              CURSOS
              SOMENTE APARECE SE EXISTIREM CURSOS PUBLICADOS
         ====================================================== -->
-
-        
-
-        <section class="courses-section">
-
-            <div class="container">
-
-                <div class="section-header">
-
-                    <span>
+<section class="courses-section">
+<div class="container">
+<div class="section-header">
+<span>
                         NOSSAS CAPACITAÇÕES
                     </span>
-
-                    <h2>
+<h2>
                         Cursos disponíveis
                     </h2>
-
-                    <p>
+<p>
                         Escolha uma capacitação e desenvolva
                         novos conhecimentos para sua trajetória.
                     </p>
-
-                </div>
-
-                <div class="course-carousel" data-course-carousel aria-label="Carrossel de cursos disponíveis" aria-roledescription="carrossel">
-                    <div class="course-carousel-toolbar">
-                        <p class="carousel-helper">Os cursos passam automaticamente a cada 2 segundos. Escolha o seu e fale com nossa equipe.</p>
-                        <div class="course-carousel-arrows">
-                            <button class="carousel-arrow" type="button" data-carousel-prev aria-label="Curso anterior">&#8592;</button>
-                            <button class="carousel-arrow" type="button" data-carousel-next aria-label="Próximo curso">&#8594;</button>
-                        </div>
-                    </div>
-                    <div class="course-carousel-viewport" tabindex="0" aria-label="Lista de cursos; use as setas para navegar">
-                        <div class="course-carousel-track">
+</div>
+<div aria-label="Carrossel de cursos disponíveis" aria-roledescription="carrossel" class="course-carousel" data-course-carousel="">
+<div class="course-carousel-toolbar">
+<p class="carousel-helper">Os cursos passam automaticamente a cada 2 segundos. Escolha o seu e fale com nossa equipe.</p>
+<div class="course-carousel-arrows">
+<button aria-label="Curso anterior" class="carousel-arrow" data-carousel-prev="" type="button">←</button>
+<button aria-label="Próximo curso" class="carousel-arrow" data-carousel-next="" type="button">→</button>
+</div>
+</div>
+<div aria-label="Lista de cursos; use as setas para navegar" class="course-carousel-viewport" tabindex="0">
+<div class="course-carousel-track">
 <article class="course-card carousel-course-card">
-                        <div class="course-image course-visual course-visual--professional" aria-hidden="true">
-                            <span class="course-visual-ring"></span><span class="course-visual-mark">BC</span>
-                            <span class="course-visual-label">FIREMEN CURSOS</span>
-                        </div>
-                        <div class="course-content">
-                            <span class="course-category">Formação profissional</span>
-                            <h3>Bombeiro Civil Profissional</h3>
-                            <p class="course-summary">Proteção, prevenção e resposta a emergências.</p>
-                            <div class="course-facts">
-                                <div class="course-price"><small>Mensalidade</small><strong>10x de R$ 160,00</strong></div>
-                                <dl><dt>Faixa etária</dt><dd>A partir de 18 anos</dd><dt>Aulas</dt><dd>Todos os sábados</dd><dt>Horário</dt><dd>07:40 às 12:00</dd><dt>Duração</dt><dd>10 meses</dd><dt>Local</dt><dd>Escola Ateneu</dd><dt>Inscrição</dt><dd>R$ 110,00</dd></dl>
-                                <p class="course-payment-note">Comece a pagar a mensalidade só 30 dias após a inscrição.</p>
-                                <h4>Fardamento</h4>
-                                <dl><dt>Calça</dt><dd>R$ 180,00</dd><dt>Camisa</dt><dd>R$ 55,00</dd><dt>Cinto</dt><dd>R$ 45,00</dd><dt>Coturno</dt><dd>R$ 165,00</dd></dl>
-                                <p class="course-payment-note">Pedido com 50% de sinal. Restante na entrega.</p>
-                                <p class="course-limited">Vagas limitadas! Garanta já a sua.</p>
-                            </div>
-                            <a class="course-link" href="curso-bombeiro-profissional.html">Ver detalhes do curso →</a>
-                        </div>
-                    </article>
+<div aria-hidden="true" class="course-image course-visual course-visual--professional">
+<span class="course-visual-ring"></span><span class="course-visual-mark">BC</span>
+<span class="course-visual-label">FIREMEN CURSOS</span>
+</div>
+<div class="course-content">
+<span class="course-category">Formação profissional</span>
+<h3>Bombeiro Civil Profissional</h3>
+<p class="course-summary">Proteção, prevenção e resposta a emergências.</p>
+<div class="course-facts">
+<div class="course-price"><small>Mensalidade</small><strong>10x de R$ 160,00</strong></div>
+<dl><dt>Faixa etária</dt><dd>A partir de 18 anos</dd><dt>Aulas</dt><dd>Todos os sábados</dd><dt>Horário</dt><dd>07:40 às 12:00</dd><dt>Duração</dt><dd>10 meses</dd><dt>Local</dt><dd>Escola Ateneu</dd><dt>Inscrição</dt><dd>R$ 110,00</dd></dl>
+<p class="course-payment-note">Comece a pagar a mensalidade só 30 dias após a inscrição.</p>
+<h4>Fardamento</h4>
+<dl><dt>Calça</dt><dd>R$ 180,00</dd><dt>Camisa</dt><dd>R$ 55,00</dd><dt>Cinto</dt><dd>R$ 45,00</dd><dt>Coturno</dt><dd>R$ 165,00</dd></dl>
+<p class="course-payment-note">Pedido com 50% de sinal. Restante na entrega.</p>
+<p class="course-limited">Vagas limitadas! Garanta já a sua.</p>
+</div>
+<a class="course-link" href="curso-bombeiro-profissional.html">Ver detalhes do curso →</a>
+</div>
+</article>
 <article class="course-card carousel-course-card">
-                        <div class="course-image course-visual course-visual--mirim" aria-hidden="true">
-                            <span class="course-visual-ring"></span><span class="course-visual-mark">BA</span>
-                            <span class="course-visual-label">FIREMEN CURSOS</span>
-                        </div>
-                        <div class="course-content">
-                            <span class="course-category">Formação para crianças e adolescentes</span>
-                            <h3>Bombeiro Aprendiz</h3>
-                            <p class="course-summary">Aprendizado, responsabilidade e cidadania.</p>
-                            <div class="course-facts">
-                                <div class="course-price"><small>Mensalidade</small><strong>R$ 89,99 por mês</strong></div>
-                                <dl><dt>Faixa etária</dt><dd>De 6 a 17 anos</dd><dt>Aulas</dt><dd>Todos os sábados</dd><dt>Horário</dt><dd>6 a 10 anos: 07:40 às 12:00<br>11 a 17 anos: 07:40 às 15:00</dd><dt>Duração</dt><dd>12 meses</dd><dt>Local</dt><dd>Escola Ateneu</dd><dt>Inscrição</dt><dd>R$ 110,00</dd></dl>
-                                <p class="course-payment-note">Comece a pagar a mensalidade só 30 dias após a inscrição.</p>
-                                <h4>Fardamento</h4>
-                                <dl><dt>Calça</dt><dd>R$ 180,00</dd><dt>Camisa</dt><dd>R$ 55,00</dd><dt>Cinto</dt><dd>R$ 45,00</dd><dt>Coturno</dt><dd>R$ 165,00</dd></dl>
-                                <p class="course-payment-note">Pedido com 50% de sinal. Restante na entrega.</p>
-                                <p class="course-limited">Vagas limitadas! Garanta já a sua.</p>
-                            </div>
-                            <a class="course-link" href="curso-bombeiro-aprendiz.html">Ver detalhes do curso →</a>
-                        </div>
-                    </article>
+<div aria-hidden="true" class="course-image course-visual course-visual--mirim">
+<span class="course-visual-ring"></span><span class="course-visual-mark">BA</span>
+<span class="course-visual-label">FIREMEN CURSOS</span>
+</div>
+<div class="course-content">
+<span class="course-category">Formação para crianças e adolescentes</span>
+<h3>Bombeiro Aprendiz</h3>
+<p class="course-summary">Aprendizado, responsabilidade e cidadania.</p>
+<div class="course-facts">
+<div class="course-price"><small>Mensalidade</small><strong>R$ 89,99 por mês</strong></div>
+<dl><dt>Faixa etária</dt><dd>De 6 a 17 anos</dd><dt>Aulas</dt><dd>Todos os sábados</dd><dt>Horário</dt><dd>6 a 10 anos: 07:40 às 12:00<br/>11 a 17 anos: 07:40 às 15:00</dd><dt>Duração</dt><dd>12 meses</dd><dt>Local</dt><dd>Escola Ateneu</dd><dt>Inscrição</dt><dd>R$ 110,00</dd></dl>
+<p class="course-payment-note">Comece a pagar a mensalidade só 30 dias após a inscrição.</p>
+<h4>Fardamento</h4>
+<dl><dt>Calça</dt><dd>R$ 180,00</dd><dt>Camisa</dt><dd>R$ 55,00</dd><dt>Cinto</dt><dd>R$ 45,00</dd><dt>Coturno</dt><dd>R$ 165,00</dd></dl>
+<p class="course-payment-note">Pedido com 50% de sinal. Restante na entrega.</p>
+<p class="course-limited">Vagas limitadas! Garanta já a sua.</p>
+</div>
+<a class="course-link" href="curso-bombeiro-aprendiz.html">Ver detalhes do curso →</a>
+</div>
+</article>
+<article class="course-card carousel-course-card"><div aria-hidden="true" class="course-image course-visual course-visual--lifeguard"><span class="course-visual-ring"></span><span class="course-visual-mark">GV</span><span class="course-visual-label">FIREMEN CURSOS</span></div><div class="course-content"><span class="course-category">Segurança aquática</span><h3>Guardiã de Piscina</h3><p class="course-summary">Prevenção de acidentes e proteção de vidas em ambientes aquáticos.</p><div class="course-facts"><div class="course-price"><small>Investimento</small><strong>Sob consulta</strong></div><dl><dt>Público-alvo</dt><dd>Interessados em segurança aquática</dd><dt>Aulas</dt><dd>Teóricas e práticas</dd><dt>Horário</dt><dd>Sob consulta</dd><dt>Carga horária</dt><dd>100 horas</dd><dt>Local</dt><dd>Sob consulta</dd><dt>Inscrição</dt><dd>Pelo WhatsApp</dd></dl><p class="course-payment-note">Consulte as próximas turmas e condições de pagamento.</p><h4>Principais conteúdos</h4><ul class="course-topics"><li>Prevenção de afogamentos</li><li>Salvamento aquático</li><li>Primeiros socorros e RCP</li><li>Equipamentos de salvamento</li></ul><p class="course-payment-note">Confira a grade completa na página do curso.</p><p class="course-limited">Entre em contato e saiba mais.</p></div><a class="course-link" href="curso-guarda-vidas.html">Ver detalhes do curso →</a></div></article>
+<article class="course-card carousel-course-card"><div aria-hidden="true" class="course-image course-visual course-visual--rescuer"><span class="course-visual-ring"></span><span class="course-visual-mark">SO</span><span class="course-visual-label">FIREMEN CURSOS</span></div><div class="course-content"><span class="course-category">Atendimento de emergência</span><h3>Socorrista</h3><p class="course-summary">Preparação para atendimento inicial em situações de emergência.</p><div class="course-facts"><div class="course-price"><small>Investimento</small><strong>Sob consulta</strong></div><dl><dt>Público-alvo</dt><dd>Interessados em primeiros socorros</dd><dt>Aulas</dt><dd>Teóricas e práticas</dd><dt>Horário</dt><dd>Sob consulta</dd><dt>Carga horária</dt><dd>130 horas</dd><dt>Local</dt><dd>Sob consulta</dd><dt>Inscrição</dt><dd>Pelo WhatsApp</dd></dl><p class="course-payment-note">Consulte as próximas turmas e condições de pagamento.</p><h4>Principais conteúdos</h4><ul class="course-topics"><li>Avaliação inicial da vítima</li><li>Suporte básico de vida e DEA</li><li>Traumas e emergências clínicas</li><li>Imobilização e transporte</li></ul><p class="course-payment-note">Confira a grade completa na página do curso.</p><p class="course-limited">Entre em contato e saiba mais.</p></div><a class="course-link" href="curso-socorrista.html">Ver detalhes do curso →</a></div></article><article class="course-card carousel-course-card"><div aria-hidden="true" class="course-image course-visual course-visual--rescuer"><span class="course-visual-ring"></span><span class="course-visual-mark">BR</span><span class="course-visual-label">FIREMEN CURSOS</span></div><div class="course-content"><span class="course-category">Prevenção e emergência</span><h3>Brigadista</h3><p class="course-summary">Prevenção de incêndios e atuação inicial em emergências.</p><div class="course-facts"><div class="course-price"><small>Investimento</small><strong>Sob consulta</strong></div><dl><dt>Público-alvo</dt><dd>Equipes e interessados em prevenção</dd><dt>Aulas</dt><dd>Teóricas e práticas</dd><dt>Horário</dt><dd>Sob consulta</dd><dt>Carga horária</dt><dd>8 horas</dd><dt>Local</dt><dd>Sob consulta</dd><dt>Inscrição</dt><dd>Pelo WhatsApp</dd></dl><p class="course-payment-note">Consulte as próximas turmas e condições de pagamento.</p><h4>Principais conteúdos</h4><ul class="course-topics"><li>Classes de incêndio e extintores</li><li>Prevenção e combate inicial</li><li>Evacuação e abandono de área</li><li>Primeiros socorros e RCP</li></ul><p class="course-payment-note">Confira a grade completa na página do curso.</p><p class="course-limited">Entre em contato e saiba mais.</p></div><a class="course-link" href="curso-brigadista.html">Ver detalhes do curso →</a></div></article><article class="course-card carousel-course-card"><div aria-hidden="true" class="course-image course-visual course-visual--rescuer"><span class="course-visual-ring"></span><span class="course-visual-mark">35</span><span class="course-visual-label">FIREMEN CURSOS</span></div><div class="course-content"><span class="course-category">Segurança do trabalho</span><h3>NR-35 – Trabalho em Altura</h3><p class="course-summary">Prevenção de acidentes e segurança nas atividades em altura.</p><div class="course-facts"><div class="course-price"><small>Investimento</small><strong>Sob consulta</strong></div><dl><dt>Público-alvo</dt><dd>Trabalhadores em altura</dd><dt>Aulas</dt><dd>Teóricas e práticas</dd><dt>Horário</dt><dd>Sob consulta</dd><dt>Carga horária</dt><dd>16 horas</dd><dt>Local</dt><dd>Sob consulta</dd><dt>Inscrição</dt><dd>Pelo WhatsApp</dd></dl><p class="course-payment-note">Consulte as próximas turmas e condições de pagamento.</p><h4>Principais conteúdos</h4><ul class="course-topics"><li>Análise de riscos</li><li>Proteção contra quedas</li><li>Ancoragem e inspeção de EPIs</li><li>Emergências e noções de resgate</li></ul><p class="course-payment-note">Confira a grade completa na página do curso.</p><p class="course-limited">Entre em contato e saiba mais.</p></div><a class="course-link" href="curso-nr-35.html">Ver detalhes do curso →</a></div></article><article class="course-card carousel-course-card"><div aria-hidden="true" class="course-image course-visual course-visual--rescuer"><span class="course-visual-ring"></span><span class="course-visual-mark">33</span><span class="course-visual-label">FIREMEN CURSOS</span></div><div class="course-content"><span class="course-category">Segurança do trabalho</span><h3>NR-33 – Segurança em Espaços Confinados</h3><p class="course-summary">Reconhecimento de riscos e prevenção em espaços confinados.</p><div class="course-facts"><div class="course-price"><small>Investimento</small><strong>Sob consulta</strong></div><dl><dt>Público-alvo</dt><dd>Trabalhadores em espaços confinados</dd><dt>Aulas</dt><dd>A confirmar</dd><dt>Horário</dt><dd>Sob consulta</dd><dt>Carga horária</dt><dd>12 horas</dd><dt>Local</dt><dd>Sob consulta</dd><dt>Inscrição</dt><dd>Pelo WhatsApp</dd></dl><p class="course-payment-note">Consulte as próximas turmas e condições de pagamento.</p><h4>Principais conteúdos</h4><ul class="course-topics"><li>Riscos e monitoramento atmosférico</li><li>Equipamentos de proteção</li><li>Permissão de Entrada e Trabalho</li><li>Emergência e salvamento</li></ul><p class="course-payment-note">Confira a grade completa na página do curso.</p><p class="course-limited">Entre em contato e saiba mais.</p></div><a class="course-link" href="curso-nr-33.html">Ver detalhes do curso →</a></div></article><article class="course-card carousel-course-card"><div aria-hidden="true" class="course-image course-visual course-visual--rescuer"><span class="course-visual-ring"></span><span class="course-visual-mark">CI</span><span class="course-visual-label">FIREMEN CURSOS</span></div><div class="course-content"><span class="course-category">Saúde e assistência</span><h3>Cuidador de Idosos</h3><p class="course-summary">Assistência humanizada e cuidados com a pessoa idosa.</p><div class="course-facts"><div class="course-price"><small>Investimento</small><strong>Sob consulta</strong></div><dl><dt>Público-alvo</dt><dd>Interessados na assistência ao idoso</dd><dt>Aulas</dt><dd>A confirmar</dd><dt>Horário</dt><dd>Sob consulta</dd><dt>Carga horária</dt><dd>160 horas</dd><dt>Local</dt><dd>Sob consulta</dd><dt>Inscrição</dt><dd>Pelo WhatsApp</dd></dl><p class="course-payment-note">Consulte as próximas turmas e condições de pagamento.</p><h4>Principais conteúdos</h4><ul class="course-topics"><li>Higiene, conforto e alimentação</li><li>Mobilização e prevenção de quedas</li><li>Demências e cuidados especiais</li><li>Primeiros socorros e humanização</li></ul><p class="course-payment-note">Confira a grade completa na página do curso.</p><p class="course-limited">Entre em contato e saiba mais.</p></div><a class="course-link" href="curso-cuidador-idosos.html">Ver detalhes do curso →</a></div></article><article class="course-card carousel-course-card"><div aria-hidden="true" class="course-image course-visual course-visual--rescuer"><span class="course-visual-ring"></span><span class="course-visual-mark">BP</span><span class="course-visual-label">FIREMEN CURSOS</span></div><div class="course-content"><span class="course-category">Beleza e saúde</span><h3>Furo Humanizado e Body Piercing</h3><p class="course-summary">Técnicas de perfuração, escolha de joias e atendimento humanizado.</p><div class="course-facts"><div class="course-price"><small>Investimento</small><strong>Sob consulta</strong></div><dl><dt>Público-alvo</dt><dd>Interessados em beleza e saúde</dd><dt>Aulas</dt><dd>Teóricas e práticas</dd><dt>Horário</dt><dd>Sob consulta</dd><dt>Carga horária</dt><dd>25 horas</dd><dt>Local</dt><dd>Sob consulta</dd><dt>Inscrição</dt><dd>Pelo WhatsApp</dd></dl><p class="course-payment-note">Consulte as próximas turmas e condições de pagamento.</p><h4>Principais conteúdos</h4><ul class="course-topics"><li>Biossegurança e esterilização</li><li>Furo humanizado do lóbulo</li><li>Body piercing e escolha de joias</li><li>Cicatrização e cuidados pós-furo</li></ul><p class="course-payment-note">Confira a grade completa na página do curso.</p><p class="course-limited">Entre em contato e saiba mais.</p></div><a class="course-link" href="curso-body-piercing.html">Ver detalhes do curso →</a></div></article><article class="course-card carousel-course-card"><div aria-hidden="true" class="course-image course-visual course-visual--rescuer"><span class="course-visual-ring"></span><span class="course-visual-mark">PV</span><span class="course-visual-label">FIREMEN CURSOS</span></div><div class="course-content"><span class="course-category">Saúde</span><h3>Punção Venosa</h3><p class="course-summary">Aprimoramento em acesso venoso periférico e cuidados com o paciente.</p><div class="course-facts"><div class="course-price"><small>Investimento</small><strong>Sob consulta</strong></div><dl><dt>Público-alvo</dt><dd>Estudantes e profissionais de saúde</dd><dt>Aulas</dt><dd>Teóricas e práticas</dd><dt>Horário</dt><dd>Sob consulta</dd><dt>Carga horária</dt><dd>A confirmar</dd><dt>Local</dt><dd>Sob consulta</dd><dt>Inscrição</dt><dd>Pelo WhatsApp</dd></dl><p class="course-payment-note">Consulte as próximas turmas e condições de pagamento.</p><h4>Principais conteúdos</h4><ul class="course-topics"><li>Anatomia e avaliação do acesso</li><li>Biossegurança e materiais</li><li>Técnicas em simulação</li><li>Prevenção de intercorrências</li></ul><p class="course-payment-note">Confira a grade completa na página do curso.</p><p class="course-limited">Entre em contato e saiba mais.</p></div><a class="course-link" href="curso-puncao-venosa.html">Ver detalhes do curso →</a></div></article>
 <article class="course-card carousel-course-card">
-                        <div class="course-image course-visual course-visual--lifeguard" aria-hidden="true">
-                            <span class="course-visual-ring"></span><span class="course-visual-mark">GV</span>
-                            <span class="course-visual-label">FIREMEN CURSOS</span>
-                        </div>
-                        <div class="course-content">
-                            <span class="course-category">Segurança aquática</span>
-                            <h3>Guarda-Vidas</h3>
-                            <p class="course-summary">Conheça a capacitação em guarda-vidas.</p>
-                            <a class="course-link" href="curso-guarda-vidas.html">Ver detalhes do curso →</a>
-                        </div>
-                    </article>
-<article class="course-card carousel-course-card">
-                        <div class="course-image course-visual course-visual--rescuer" aria-hidden="true">
-                            <span class="course-visual-ring"></span><span class="course-visual-mark">SO</span>
-                            <span class="course-visual-label">FIREMEN CURSOS</span>
-                        </div>
-                        <div class="course-content">
-                            <span class="course-category">Atendimento de emergência</span>
-                            <h3>Socorrista</h3>
-                            <p class="course-summary">Conheça a capacitação em socorrismo.</p>
-                            <a class="course-link" href="curso-socorrista.html">Ver detalhes do curso →</a>
-                        </div>
-                    </article>
-<article class="course-card carousel-course-card">
-
-                        <!-- IMAGEM -->
-
-                        <div class="course-image">
-
-                            
-
-                            
-
-                            
-
-                            <img
-                                src="assets/curso-4.png"
-                                alt="Atendimento Pré-Hospitalar (APH)"
-                                loading="lazy"
-                            >
-
-                            
-
-                            
-
-                        </div>
-
-
-                        <!-- CONTEÚDO -->
-
-                        <div class="course-content">
-
-                            <span class="course-category">
+<!-- IMAGEM -->
+<div class="course-image">
+<img alt="Atendimento Pré-Hospitalar (APH)" loading="lazy" src="assets/curso-4.png"/>
+</div>
+<!-- CONTEÚDO -->
+<div class="course-content">
+<span class="course-category">
                                 Capacitação
                             </span>
-
-                            <h3>
+<h3>
                                 Atendimento Pré-Hospitalar (APH)
                             </h3>
 
-                            <p>
-                                O que você aprende
-Avaliação de cena: Como garantir a segurança da equipe e da vítima antes de agir.
-Suporte Básico de Vida (SBV): Reconhecimento de Parada Cardiorrespiratória (PCR) e aplicação de Reanimação Cardiopulmonar 
-(RCP).
-Atendimento ao trauma: Protocolos para acidentes de trânsito, controle de hemorragias, imobilização e transporte seguro de vítimas.
-Emergências clínicas: Condutas iniciais diante de casos de engasgo, infarto, AVC ou crises convulsivas
-                            </p>
 
-                            
-
-                            <p class="course-hours">
-
-                                <strong>
-                                    Carga horária:
-                                </strong>
-
-                                140h
-
-                            </p>
-
-                            
-
-                            <a href="curso-detalhes.html" class="course-link">
-
-                                Ver curso
-
-                                <span aria-hidden="true">
-                                    →
-                                </span>
-
-                            </a>
-
-                        </div>
-
-                    </article>
-                        </div>
-                    </div>
-                    <div class="course-carousel-footer">
-                        <div class="course-carousel-dots" aria-label="Escolher curso no carrossel"></div>
-                        <a class="course-carousel-all" href="cursos.html">Ver todos os cursos <span aria-hidden="true">→</span></a>
-                    </div>
-                </div>
-
-            </div>
-
-        </section>
-
-        
-
-
-        <!-- =====================================================
+<p class="course-summary">Atendimento inicial e suporte à vida em emergências.</p><div class="course-facts"><div class="course-price"><small>Investimento</small><strong>Sob consulta</strong></div><dl><dt>Público-alvo</dt><dd>Interessados em atendimento inicial</dd><dt>Aulas</dt><dd>A confirmar</dd><dt>Horário</dt><dd>Sob consulta</dd><dt>Carga horária</dt><dd>140 horas</dd><dt>Local</dt><dd>Sob consulta</dd><dt>Inscrição</dt><dd>Pelo WhatsApp</dd></dl><p class="course-payment-note">Consulte as próximas turmas e condições de pagamento.</p><h4>Principais conteúdos</h4><ul class="course-topics"><li>Avaliação e segurança da cena</li><li>Suporte básico de vida e RCP</li><li>Atendimento ao trauma</li><li>Emergências clínicas</li></ul><p class="course-payment-note">Confira a grade completa na página do curso.</p><p class="course-limited">Entre em contato e saiba mais.</p></div><a class="course-link" href="curso-detalhes.html">Ver detalhes do curso →</a>
+</div>
+</article>
+</div>
+</div>
+<div class="course-carousel-footer">
+<div aria-label="Escolher curso no carrossel" class="course-carousel-dots"></div>
+<a class="course-carousel-all" href="cursos.html">Ver todos os cursos <span aria-hidden="true">→</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- =====================================================
              SOBRE A FIREMEN
         ====================================================== -->
-
-        <section id="sobre" class="about-section about-brand-section">
-
-            <div class="container">
-
-                <div class="section-header">
-
-                    <span>
+<section class="about-section about-brand-section" id="sobre">
+<div class="container">
+<div class="section-header">
+<span>
                         SOBRE A FIREMEN
                     </span>
-
-                    <h2>
+<h2>
                         Nossa História Desde 2019
                     </h2>
-
-                    <div class="about-text">
-
-                        <p>
+<div class="about-text">
+<p>
                             A escola Firemen nasceu com um propósito que vai muito além de oferecer cursos:
                             acrescentar conhecimento, valores e novas possibilidades à vida de crianças e adolescentes,
                             ajudando cada aluno a enxergar que é possível construir um futuro melhor.
                         </p>
-
-                        <p>
+<p>
                             Ao longo dessa caminhada, já foram formadas mais de 20 turmas,
                             levando aprendizado, disciplina, responsabilidade, cidadania e
                             preparação para novos desafios.
                         </p>
-
-                        <p>
+<p>
                             Um dos grandes diferenciais da Firemen é o acolhimento.
                             Acreditamos que cada aluno precisa ser visto, ouvido e respeitado em sua individualidade.
                             Por trás de cada matrícula existe uma história, um sonho e uma família que deposita
                             confiança em nosso trabalho.
                         </p>
-
-                        <p>
+<p>
                             À frente desse propósito está Wanessa Cabral, que acredita que educar também é acolher,
                             incentivar e acreditar no potencial de cada aluno. Seu compromisso com a formação humana
                             e profissional é parte essencial da identidade da escola.
                         </p>
-
-                        <p>
+<p>
                             Além da formação de crianças e adolescentes, a Firemen também busca contribuir para a
                             preparação de jovens e adultos por meio de cursos e capacitações na área da saúde,
                             oferecendo conhecimento que pode abrir portas e fortalecer a formação profissional.
                         </p>
-
-                        <p>
+<p>
                             Nossa história é construída por cada aluno que passou por aqui, por cada família que confiou
                             em nosso trabalho e por cada sonho que começou dentro de uma sala de aula.
                         </p>
-
-                        <p>
+<p>
                             Desde 2019, seguimos acreditando que uma oportunidade pode mudar uma trajetória — e que
                             educar hoje é ajudar a construir os profissionais, cidadãos e seres humanos do amanhã.
                         </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- =====================================================
+</div>
+</div>
+</div>
+</section>
+<!-- =====================================================
              CONTATO
         ====================================================== -->
-
-        <section id="contato" class="contact-section">
-
-            <div class="container">
-
-                <div class="section-header contact-header">
-
-                    <span>
+<section class="contact-section" id="contato">
+<div class="container">
+<div class="section-header contact-header">
+<span>
                         FALE CONOSCO
                     </span>
-
-                    <h2>
+<h2>
                         Entre em contato
                     </h2>
-
-                    <p>
+<p>
                         Estamos prontos para ajudar.
                         Entre em contato com a FIREMEN
                         e tire suas dúvidas sobre nossos cursos.
                     </p>
-
-                </div>
-
-
-                <!-- CARDS DE CONTATO -->
-
-                <div class="contact-grid">
-
-                    <!-- WHATSAPP -->
-
-                    <article class="contact-card">
-
-                        <div class="contact-icon whatsapp-icon" aria-hidden="true">
-
-                            <svg viewBox="0 0 24 24">
-
-                                <path
-                                    d="M20.52 3.48A11.87 11.87 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.6 5.96L.05 24l6.27-1.64a11.9 11.9 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.91a11.86 11.86 0 0 0-3.44-8.43ZM12.06 21.8h-.01a9.88 9.88 0 0 1-5.03-1.38l-.36-.21-3.72.97.99-3.63-.24-.37a9.9 9.9 0 1 1 8.37 4.62Zm5.43-7.42c-.3-.15-1.77-.87-2.05-.97-.28-.1-.49-.15-.7.15-.2.3-.8.97-.98 1.17-.18.2-.36.23-.66.08-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.48-1.74-1.65-2.03-.17-.3-.02-.46.13-.61.13-.13.3-.36.45-.54.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.08-.15-.7-1.68-.96-2.3-.25-.6-.5-.52-.7-.53h-.6c-.2 0-.53.08-.81.38-.28.3-1.06 1.03-1.06 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.24 5.13 4.54.72.31 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.18-1.42-.08-.13-.28-.2-.58-.35Z"
-                                />
-
-                            </svg>
-
-                        </div>
-
-                        <div class="contact-info">
-
-                            <span>
+</div>
+<!-- CARDS DE CONTATO -->
+<div class="contact-grid">
+<!-- WHATSAPP -->
+<article class="contact-card">
+<div aria-hidden="true" class="contact-icon whatsapp-icon">
+<svg viewbox="0 0 24 24">
+<path d="M20.52 3.48A11.87 11.87 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.91c0 2.1.55 4.15 1.6 5.96L.05 24l6.27-1.64a11.9 11.9 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.91a11.86 11.86 0 0 0-3.44-8.43ZM12.06 21.8h-.01a9.88 9.88 0 0 1-5.03-1.38l-.36-.21-3.72.97.99-3.63-.24-.37a9.9 9.9 0 1 1 8.37 4.62Zm5.43-7.42c-.3-.15-1.77-.87-2.05-.97-.28-.1-.49-.15-.7.15-.2.3-.8.97-.98 1.17-.18.2-.36.23-.66.08-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.48-1.74-1.65-2.03-.17-.3-.02-.46.13-.61.13-.13.3-.36.45-.54.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.08-.15-.7-1.68-.96-2.3-.25-.6-.5-.52-.7-.53h-.6c-.2 0-.53.08-.81.38-.28.3-1.06 1.03-1.06 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.24 5.13 4.54.72.31 1.28.5 1.72.64.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.18-1.42-.08-.13-.28-.2-.58-.35Z"></path>
+</svg>
+</div>
+<div class="contact-info">
+<span>
                                 WHATSAPP
                             </span>
-
-                            <h3>
+<h3>
                                 Fale conosco
                             </h3>
-
-                            <p>
+<p>
                                 Tire suas dúvidas diretamente
                                 com nossa equipe.
                             </p>
-
-                            <a
-                                href="https://wa.me/5584987589497?text=Ol%C3%A1%2C%20entrei%20em%20contato%20atrav%C3%A9s%20do%20site%20da%20FIREMEN%20CURSOS%20e%20gostaria%20de%20obter%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20cursos."
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="contact-link"
-                            >
+<a class="contact-link" href="https://wa.me/5584987589497?text=Ol%C3%A1%2C%20entrei%20em%20contato%20atrav%C3%A9s%20do%20site%20da%20FIREMEN%20CURSOS%20e%20gostaria%20de%20obter%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20cursos." rel="noopener noreferrer" target="_blank">
                                 Conversar pelo WhatsApp
 
                                 <span aria-hidden="true">
                                     →
                                 </span>
-
-                            </a>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- E-MAIL -->
-
-                    <article class="contact-card">
-
-                        <div class="contact-icon email-icon" aria-hidden="true">
-
-                            <svg viewBox="0 0 24 24">
-
-                                <path
-                                    d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"
-                                />
-
-                            </svg>
-
-                        </div>
-
-                        <div class="contact-info">
-
-                            <span>
+</a>
+</div>
+</article>
+<!-- E-MAIL -->
+<article class="contact-card">
+<div aria-hidden="true" class="contact-icon email-icon">
+<svg viewbox="0 0 24 24">
+<path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"></path>
+</svg>
+</div>
+<div class="contact-info">
+<span>
                                 E-MAIL
                             </span>
-
-                            <h3>
+<h3>
                                 Envie uma mensagem
                             </h3>
-
-                            <p>
+<p>
                                 Entre em contato por e-mail
                                 para informações e dúvidas.
                             </p>
-
-                            <a
-                                href="mailto:firemencursosrw@gmail.com"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="contact-link"
-                            >
+<a class="contact-link" href="mailto:firemencursosrw@gmail.com" rel="noopener noreferrer" target="_blank">
                                 Enviar e-mail
 
                                 <span aria-hidden="true">
                                     →
                                 </span>
-
-                            </a>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- INSTAGRAM -->
-
-                    <article class="contact-card">
-
-                        <div class="contact-icon instagram-icon" aria-hidden="true">
-
-                            <svg viewBox="0 0 24 24" aria-hidden="true">
-
-                                <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5Zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5Zm5.25-3a1.25 1.25 0 1 1-1.25 1.25A1.25 1.25 0 0 1 17.25 6.5Z"/>
-
-                            </svg>
-
-                        </div>
-
-                        <div class="contact-info">
-
-                            <span>
+</a>
+</div>
+</article>
+<!-- INSTAGRAM -->
+<article class="contact-card">
+<div aria-hidden="true" class="contact-icon instagram-icon">
+<svg aria-hidden="true" viewbox="0 0 24 24">
+<path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5Zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5Zm5.25-3a1.25 1.25 0 1 1-1.25 1.25A1.25 1.25 0 0 1 17.25 6.5Z"></path>
+</svg>
+</div>
+<div class="contact-info">
+<span>
                                 INSTAGRAM
                             </span>
-
-                            <h3>
+<h3>
                                 Acompanhe a FIREMEN
                             </h3>
-
-                            <p>
+<p>
                                 Acompanhe nossas novidades, cursos e conteúdos pelo Instagram.
                             </p>
-
-                            <a
-                                href="https://www.instagram.com/wanessacabralfiremencursos/"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="contact-link"
-                            >
+<a class="contact-link" href="https://www.instagram.com/wanessacabralfiremencursos/" rel="noopener noreferrer" target="_blank">
                                 Acessar Instagram
 
                                 <span aria-hidden="true">
                                     →
                                 </span>
-
-                            </a>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- LOCALIZAÇÃO -->
-
-                    <article class="contact-card">
-
-                        <div class="contact-icon location-icon" aria-hidden="true">
-
-                            <svg viewBox="0 0 24 24">
-
-                                <path
-                                    d="M12 2a8 8 0 0 0-8 8c0 5.5 8 12 8 12s8-6.5 8-12a8 8 0 0 0-8-8Zm0 11a3 3 0 1 1 3-3 3 3 0 0 1-3 3Z"
-                                />
-
-                            </svg>
-
-                        </div>
-
-                        <div class="contact-info">
-
-                            <span>
+</a>
+</div>
+</article>
+<!-- LOCALIZAÇÃO -->
+<article class="contact-card">
+<div aria-hidden="true" class="contact-icon location-icon">
+<svg viewbox="0 0 24 24">
+<path d="M12 2a8 8 0 0 0-8 8c0 5.5 8 12 8 12s8-6.5 8-12a8 8 0 0 0-8-8Zm0 11a3 3 0 1 1 3-3 3 3 0 0 1-3 3Z"></path>
+</svg>
+</div>
+<div class="contact-info">
+<span>
                                 LOCALIZAÇÃO
                             </span>
-
-                            <h3>
+<h3>
                                 Colégio Estadual do Atheneu
                                 Norte Riograndense
                             </h3>
-
-                            <p>
+<p>
                                 Av. Campos Sales, 393 -
                                 Petrópolis, Natal - RN,
                                 59020-300
                             </p>
-
-                            <a
-                                href="https://maps.app.goo.gl/85DVcKZSRoXEwh6g7"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                class="contact-link"
-                            >
+<a class="contact-link" href="https://maps.app.goo.gl/85DVcKZSRoXEwh6g7" rel="noopener noreferrer" target="_blank">
                                 Ver localização
 
                                 <span aria-hidden="true">
                                     →
                                 </span>
-
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- =========================================================
+</a>
+</div>
+</article>
+</div>
+</div>
+</section>
+</main>
+<!-- =========================================================
          FOOTER
     ========================================================== -->
-
-    <footer class="site-footer">
-
-        <div class="container footer-content">
-
-            <div class="footer-brand">
-
-                <strong>
+<footer class="site-footer">
+<div class="container footer-content">
+<div class="footer-brand">
+<strong>
                     FIREMEN CURSOS
                 </strong>
-
-                <p>
+<p>
                     Capacitação para o seu futuro.
                 </p>
-
-            </div>
-
-            <div class="footer-copy">
-
-                <p>
+</div>
+<div class="footer-copy">
+<p>
                     © 2026 FIREMEN CURSOS.
                     Todos os direitos reservados.
                 </p>
-
-            </div>
-
-        </div>
-
-    </footer>
-
-
-    <!-- JAVASCRIPT -->
-
-    <script src="js/app.js"></script>
-    <script src="js/notificacoes.js"></script>
-    <script src="js/menu.js"></script>
-    <script src="js/carousel.js" defer></script>
-
-
+</div>
+</div>
+</footer>
+<!-- JAVASCRIPT -->
+<script src="js/app.js"></script>
+<script src="js/notificacoes.js"></script>
+<script src="js/menu.js"></script>
+<script defer="" src="js/carousel.js"></script>
 <script>
 (function () {
     if ("serviceWorker" in navigator) {
@@ -675,5 +406,4 @@ Emergências clínicas: Condutas iniciais diante de casos de engasgo, infarto, A
 </script>
 <script src="js/static-mode.js"></script>
 </body>
-
 </html>
