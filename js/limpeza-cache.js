@@ -1,0 +1,1 @@
+(()=>{document.getElementById('static-mode-notice')?.remove(); if(!('serviceWorker' in navigator))return; navigator.serviceWorker.getRegistrations().then(async regs=>{for(const r of regs){if(new URL(r.active?.scriptURL || r.waiting?.scriptURL || r.installing?.scriptURL || location.href).pathname === '/service-worker.js') await r.unregister();}}).catch(()=>{});})();

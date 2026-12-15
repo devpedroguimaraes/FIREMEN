@@ -332,18 +332,10 @@
 </div>
 </main>
 
-<script>
-        (function () {
-            if ("serviceWorker" in navigator) {
-                window.addEventListener("load", function () {
-                    navigator.serviceWorker.register("/service-worker.js", { scope: "/" })
-                        .catch(function (error) { console.warn("FIREMEN PWA:", error); });
-                });
-            }
-        })();
-    </script>
+
 <script src="js/menu.js"></script>
-<script src="js/static-mode.js"></script>
+
 <script src="js/sparks.js"></script>
+<script src="js/limpeza-cache.js?v=20261215-2"></script>
 </body>
 </html>
