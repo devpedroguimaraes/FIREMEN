@@ -1,0 +1,46 @@
+/* Capas ilustrativas dos cursos FIREMEN: imagens responsivas, sem cortes no enquadramento. */
+.course-image.course-photo {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+    padding: 0;
+}
+.course-image.course-photo::before,
+.course-image.course-photo::after { content: none; }
+.course-photo .course-photo-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+.detail-hero .course-detail-media {
+    align-self: start;
+    width: 100%;
+    min-height: 0;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+}
+.detail-hero .course-detail-media .course-detail-photo-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* Foto de divulgação do curso de Furo Humanizado: enquadre o rosto nos cards
+   e mantenha a composição original em retrato na página do curso. */
+.course-photo .course-photo-image--portrait {
+    object-position: center top;
+}
+.detail-hero .course-detail-media--portrait {
+    aspect-ratio: auto;
+}
+.detail-hero .course-detail-media--portrait .course-detail-photo-image {
+    height: auto;
+    object-fit: contain;
+}
