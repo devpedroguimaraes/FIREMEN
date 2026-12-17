@@ -2338,6 +2338,9 @@ body{padding-top:78px;}
 .public-courses-page{background:#0b0b0b!important;color:#f4f4f4!important;}
 .public-courses-main{position:relative;overflow:hidden;}
 .public-courses-page .about-section{background:radial-gradient(circle at 15% 20%,rgba(181,18,23,.20),transparent 32%),linear-gradient(135deg,#0b0b0b,#171717 55%,#3b080b)!important;color:#fff!important;position:relative;overflow:hidden;}
+/* Compacta somente a faixa de apresentacao do catalogo de cursos. */
+.public-courses-page .public-courses-main > .about-section{padding:clamp(28px,3.5vw,56px) 0;}
+.public-courses-page .public-courses-main > .about-section .section-header{margin-bottom:0;}
 .public-courses-page .about-section .section-header p{color:#aaa!important;}
 .public-courses-page .courses-section{background:#0b0b0b!important;position:relative;overflow:hidden;}
 .public-courses-page .course-card{background:#151515!important;border-color:#303030!important;color:#fff!important;}
