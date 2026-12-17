@@ -2084,9 +2084,44 @@ html body { padding-top: 88px !important; }
   .mobile-header-brand span { font-size: 7px !important; }
 }
 
+/* Identidade visual e navegação no computador: logo, marca e links na mesma linha. */
 @media (min-width: 1025px) {
-  .mobile-menu-button, .mobile-header-brand { display: none !important; }
-  .site-header .main-nav { display: flex !important; position: static !important; max-height: none !important; overflow: visible !important; }
+  .mobile-menu-button { display: none !important; }
+  .site-header .container.header-content {
+    gap: clamp(12px, 1.6vw, 24px) !important;
+  }
+  .site-header .mobile-header-brand {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: center !important;
+    text-align: left !important;
+    gap: 4px !important;
+  }
+  .site-header .mobile-header-brand strong {
+    color: #fff !important;
+    font-size: clamp(18px, 1.55vw, 24px) !important;
+    font-weight: 900 !important;
+    letter-spacing: .045em !important;
+    line-height: 1.15 !important;
+    white-space: nowrap !important;
+  }
+  .site-header .mobile-header-brand span {
+    color: #D99A24 !important;
+    font-size: clamp(9px, .9vw, 12px) !important;
+    font-weight: 700 !important;
+    letter-spacing: .035em !important;
+    line-height: 1.25 !important;
+    white-space: nowrap !important;
+  }
+  .site-header .main-nav {
+    display: flex !important;
+    position: static !important;
+    justify-content: flex-end !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
 }
 
 /* CABEÇALHO MOBILE UNIFICADO — todas as páginas públicas, aluno e administração */
