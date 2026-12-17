@@ -18,6 +18,7 @@
     const clone = card.cloneNode(true);
     clone.dataset.carouselClone = 'true';
     clone.setAttribute('aria-hidden', 'true');
+    clone.querySelectorAll('img').forEach(img => { img.loading = 'lazy'; img.fetchPriority = 'low'; });
     clone.querySelectorAll('a, button, input, select, textarea, [tabindex]').forEach((element) => {
       element.setAttribute('tabindex', '-1');
     });
@@ -27,7 +28,10 @@
 
   const allCards = [...cards, ...clones];
   const motionOff = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const INTERVAL_MS = 2000;
+  const INTERVAL_MS = 5500;
+  const pauseButton = carousel.querySelector("[data-carousel-pause]");
+  let paused = motionOff.matches;
+  let interacting = false;
   let index = 0;
   let timer = null;
   let resetTimer = null;
@@ -85,7 +89,7 @@
   function startAuto() {
     if (timer !== null) clearInterval(timer);
     timer = null;
-    if (document.hidden) return;
+    if (document.hidden || paused || interacting || motionOff.matches) return;
     timer = setInterval(() => goTo(index + 1), INTERVAL_MS);
   }
 
@@ -119,7 +123,22 @@
     }, 180);
   }, { passive: true });
 
-  // Nao pausa ao passar o mouse: a troca e realmente automatica.
+  function updatePause() {
+    if (pauseButton) {
+      pauseButton.textContent = paused ? 'Retomar' : 'Pausar';
+      pauseButton.setAttribute('aria-pressed', String(paused));
+      pauseButton.setAttribute('aria-label', paused ? 'Retomar carrossel' : 'Pausar carrossel');
+      // A preferência do dispositivo por movimento reduzido é respeitada.
+      pauseButton.disabled = motionOff.matches;
+    }
+  }
+  if (pauseButton) pauseButton.addEventListener('click', () => { paused = !paused; updatePause(); startAuto(); });
+  carousel.addEventListener('mouseenter', () => { interacting = true; startAuto(); });
+  carousel.addEventListener('mouseleave', () => { interacting = carousel.contains(document.activeElement); startAuto(); });
+  carousel.addEventListener('focusin', () => { interacting = true; startAuto(); });
+  carousel.addEventListener('focusout', () => { setTimeout(() => { interacting = carousel.matches(':hover') || carousel.contains(document.activeElement); startAuto(); },0); });
+  motionOff.addEventListener('change', () => { paused = motionOff.matches; updatePause(); startAuto(); });
+  updatePause();
   document.addEventListener('visibilitychange', startAuto);
   window.addEventListener('resize', () => jumpTo(index));
   jumpTo(0);

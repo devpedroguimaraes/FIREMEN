@@ -1,13 +1,47 @@
-FIREMEN — VERSÃO HTML + CSS + JAVASCRIPT
+FIREMEN CURSOS — VERSÃO COMERCIAL
+HTML + CSS + JavaScript | Site estático para GitHub Pages
 
-Abra index.html para a página inicial. As demais páginas HTML estão na raiz.
-css/, js/ e assets/ contêm todos os arquivos visuais e scripts da aplicação.
-html-originais/ preserva integralmente os HTMLs de templates anteriores, incluindo os textos e as expressões de exibição, para consulta futura.
+PUBLICAÇÃO
+1. Extraia este ZIP. O site está na pasta FIREMEN-main.
+2. Copie SEU CONTEÚDO para a raiz do repositório FIREMEN, preservando a estrutura de pastas.
+3. Faça commit e push no GitHub. Se a sua configuração do GitHub Pages apontar para outra pasta (ex.: docs), publique lá.
+4. Confira o site em https://devpedroguimaraes.github.io/FIREMEN/ e as páginas de curso, especialmente em celular e tablet.
+5. O ZIP não publica alterações por conta própria. Faça backup do repositório antes de substituir os arquivos.
 
-As páginas HTML da raiz foram convertidas do template Flask/Jinja para HTML comum.
-Dados públicos do curso e a imagem foram incorporados à versão estática.
-Nenhum arquivo Python, Flask, SQL ou banco de dados foi incluído.
+BUSCA E PRÉ-INSCRIÇÃO
+- O catálogo permite filtrar por categoria e pesquisar termos com ou sem acentos.
+- Os cards mostram informações principais; todos os dados anteriores do catálogo estão nas páginas individuais.
+- A pré-inscrição monta uma mensagem localmente e abre o WhatsApp oficial já configurado.
+  Não grava dados, não envia automaticamente mensagens e não confirma vagas.
+- As próximas datas devem ser confirmadas pela escola. Não foram inventadas datas.
+- Depoimentos, fotografias reais de aulas/formaturas e qualificações dos instrutores precisam de material aprovado.
+  O site direciona visitantes para o Instagram existente da escola.
+- Validação de certificados: o FAQ direciona à equipe. Uma consulta automática segura requer backend e registros reais.
 
-IMPORTANTE: HTML/CSS/JS sem servidor não executam autenticação segura, consulta/gravação multiusuário, envio real de e-mails, pagamentos, emissão de documentos, Web Push ou verificações de declarações. Formulários de servidor ficam desativados com aviso, para não simular que gravaram dados. Dados pessoais e senhas do banco original não foram expostos em arquivos públicos.
+SEO
+O endereço público informado é https://devpedroguimaraes.github.io/FIREMEN/.
+Metadados individuais, imagens JPEG de compartilhamento, canonical, dados estruturados e sitemap.xml estão incluídos.
+Depois de publicar, envie o sitemap ao Search Console:
+https://devpedroguimaraes.github.io/FIREMEN/sitemap.xml
+O robots.txt foi incluído como modelo de publicação. No GitHub Pages de projeto, o robots.txt que os robôs consultam
+fica na raiz do host (https://devpedroguimaraes.github.io/robots.txt), não apenas em /FIREMEN/robots.txt.
+Se você administra o site raiz, configure-o para permitir rastreamento e indicar esse sitemap.
+Não é necessário prometer indexação imediata ou boas posições: depende do buscador.
+Se alterar o domínio, atualize canonical, metadados absolutos, JSON-LD, robots.txt e sitemap.xml.
 
-Para hospedar: envie os arquivos desta pasta para uma hospedagem estática, mantendo a estrutura.
+MEDIÇÃO OPCIONAL
+Sem um ID real de medição a integração fica desligada e nenhum script externo de Analytics é carregado.
+Para configurar, edite js/analytics-config.js e preencha o ID GA4 da escola.
+O visitante precisa autorizar a medição. Eventos personalizados:
+- course_details: clique para ver detalhes
+- enrollment_cta: clique em Quero me matricular
+- whatsapp_click: clique em contato WhatsApp
+- enrollment_whatsapp_intent: redirecionamento da solicitação de pré-inscrição
+Esses eventos indicam intenção, não matrícula confirmada.
+Revise também as configurações de medição automática da propriedade GA4 para evitar eventos duplicados.
+Os campos do formulário não são enviados nos eventos personalizados.
+Não foram configurados Google Ads, Meta Pixel ou uma conta de análise sem os identificadores e autorização do responsável.
+
+INFORMAÇÕES A CONFERIR
+O investimento do curso APH está definido como Sob consulta no catálogo e na página de detalhes.
+A atual versão não possui banco de dados, login de alunos, emissão de documentos nem validação automática de certificados.
